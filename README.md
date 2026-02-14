@@ -7,7 +7,7 @@ Shared Prettier configuration for Deep Anchor Studio projects.
 Install from GitHub:
 
 ```bash
-npm install -D deepanchorstudio/prettier-config prettier
+npm install -D Deep-Anchor-Studio/prettier-config prettier
 ```
 
 Add to your `package.json`:
